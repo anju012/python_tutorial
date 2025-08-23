@@ -66,33 +66,33 @@
 
 
 #task4
-class Book:
-    def __init__(self,title,author,copies):
-        self.title=title
-        self.author=author
-        self.copies=copies
-    def display_info(self):
-        print(f"{self.title},{self.author},{self.copies}")
-books = []
-for i in range(3):
-    title = input("Enter book title: ")
-    author = input("Enter author: ")
-    copies = int(input("Enter copies: "))
-    books.append(Book(title, author, copies))
-    print()
+# class Book:
+#     def __init__(self,title,author,copies):
+#         self.title=title
+#         self.author=author
+#         self.copies=copies
+#     def display_info(self):
+#         print(f"{self.title},{self.author},{self.copies}")
+# books = []
+# for i in range(3):
+#     title = input("Enter book title: ")
+#     author = input("Enter author: ")
+#     copies = int(input("Enter copies: "))
+#     books.append(Book(title, author, copies))
+#     print()
 
 
-search_title = input("Enter book title to search: ")
+# search_title = input("Enter book title to search: ")
 
-found = False
-for book in books:
-    if book.title.lower() == search_title.lower():
-        book.display_info()
-        found = True
-        break
+# found = False
+# for book in books:
+#     if book.title.lower() == search_title.lower():
+#         book.display_info()
+#         found = True
+#         break
 
-if not found:
-    print("Book not available")            
+# if not found:
+#     print("Book not available")            
 
 
 
